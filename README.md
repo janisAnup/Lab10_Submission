@@ -212,7 +212,7 @@ demonstrated locally using a running MySQL server.
 
 ## Live Application
 
-[Open Student Enrollment System](YOUR_STREAMLIT_APP_URL)
+[Open Student Enrollment System](https://student--enrollment.streamlit.app/)
 
 ## Reference
 
