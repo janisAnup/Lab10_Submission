@@ -1,4 +1,32 @@
+# Virtual environment
 .venv/
+venv/
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and credentials
 .env
 .streamlit/secrets.toml
+
+# Lab reports and documents
+*.pdf
+*.docx
+
+# Temporary files
+*.tmp
+~$*
+~WRL*
+
+# Test output
+sqlite_test_results.txt
+
+# Database temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# VS Code settings
+.vscode/
