@@ -1,8 +1,0 @@
-PASS STUDENT: create, search/read, update, delete
-PASS INSTRUCTOR: create, search/read, update, delete
-PASS COURSE: create, search/read, update, delete
-PASS ENROLL: create, search/read, update, delete
-PASS GRADE: create, search/read, update, delete
-PASS constraint rejection and rollback
-PASS parameterized search
-SQLite integration tests passed. MySQL and Streamlit browser not tested.
